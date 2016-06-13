@@ -6,7 +6,7 @@ We centralise all bugs and feature requests in the GitHub [issue tracker](https:
 
 ### Filing bugs
 
-Go to the issues page and check if the bug you've found has been filed by anyone else, currently or in the past. If not, you can [create a new issue](https://github.com/google/coding-with-chrome/issues/new), tag it with the **bug** label, and describe the issue with as much detail as possible. Please provide the version number of the app you are using, a step by step description of how to reproduce the bug, and if necessary any other information required, such as error messages,  [console output](https://developer.chrome.com/devtools/docs/console), code or links to screenshots.
+Go to the issues page and check if the bug you've found has been filed by anyone else, currently or in the past. If not, you can [create a new issue](https://github.com/google/coding-with-chrome/issues/new), tag it with the **bug** label, and describe the issue with as much detail as possible. Please provide the version number of the app you are using, a step by step description of how to reproduce the bug, and if necessary any other information required, such as error messages,  [console output](https://developer.chrome.com/devtools/docs/console), [debug logs](https://support.google.com/chrome/a/answer/6271282?hl=en), executed code or links to screenshots.
 
 ### Submitting feature requests
 
